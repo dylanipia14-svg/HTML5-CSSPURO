@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Datos de contacto y formulario de mensajes.">
+  <title>TecnoFix</title>
+  <link rel="stylesheet" href="../Sytiles/Styles.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="encabezadoYT">
+      <a href="index.html" class="logo">Tecno<span>Fix</span></a>
+
+      <!-- Menú hamburguesa o de tres lineas si no le entiendes -->
+      <input type="checkbox" id="menu" class="menu-check">
+      <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
+
+      <nav class="nav" aria-label="Menú principal">
+        <ul class="nav__lista">
+          <li><a class="nav-enlace" href="./index.html">Inicio</a></li>
+          <li><a class="nav-enlace" href="./productos.html">Productos</a></li>
+          <li><a class="nav-enlace" href="./nosostros.html">Nosotros</a></li>
+          <li><a class="nav-enlace" href="./contacto.html" aria-current="page">Contacto</a></li>
+          <li><a class="nav-enlace" href="./servicos.html">Servicos</a></li>
+        
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-pagina">
+      <div class="contenedor">
+        <p class="YT"><a href="index.html">Inicio</a> / Contacto</p>
+        <h1>Contáctanos</h1>
+        <p>Escríbenos tus preguntas, quejas o sugerencias.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor contacto">
+        <aside class="contacto-info">
+          <h2>Nuestra tienda</h2>
+          <address>
+            📍 Calle 5 # 10-20, Centro, Popayán – Cauca<br>
+            📞 <a href="tel:+576021234567">(602) 123 4567</a><br>
+            📱 <a href="tel:+573001234567">300 123 4567</a><br>
+            ✉️ <a href="mailto:ventas@novatech.co">ventas@novatech.co</a>
+          </address>
+          <h3 style="color:#FFFFFF;margin-top:1.2rem">Horario</h3>
+          <p>Lunes a viernes: 8:00 a.m. – 6:00 p.m.<br>Sábados: 9:00 a.m. – 1:00 p.m.</p>
+        </aside>
+
+        <form action="confirmacion.html" method="get" class="formulario">
+          <h2>Envíanos un mensaje</h2>
+          <div class="fila">
+            <div class="campo">
+              <label for="c-nombre">Nombre completo</label>
+              <input type="text" id="c-nombre" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="campo">
+              <label for="c-correo">Correo electrónico</label>
+              <input type="email" id="c-correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+            </div>
+          </div>
+          <div class="campo">
+            <label for="c-tipo">Tipo de solicitud</label>
+            <select id="c-tipo" name="tipo" required>
+              <option value="">Selecciona…</option>
+              <option value="pregunta">Pregunta</option>
+              <option value="queja">Queja</option>
+              <option value="reclamo">Reclamo</option>
+              <option value="sugerencia">Sugerencia</option>
+              <option value="garantia">Garantía</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="c-mensaje">Mensaje</label>
+            <textarea id="c-mensaje" name="mensaje" maxlength="500" placeholder="Escribe tu mensaje (máx. 500 caracteres)" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primario">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-pagina">
+      <section>
+        <h3>NovaTech Store</h3>
+        <p>Tecnología original con garantía y envíos a toda Colombia.</p>
+      </section>
+      <nav aria-label="Enlaces del pie">
+        <h3>Tienda</h3>
+        <ul>
+          <li><a href="productos.html">Catálogo</a></li>
+          <li><a href="ofertas.html">Ofertas</a></li>
+          <li><a href="carrito.html">Mi carrito</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Enlaces de la empresa">
+        <h3>Empresa</h3>
+        <ul>
+          <li><a href="./nosostros.html">Nosotros</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./servicos.html">Servicios</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h3>Contáctanos</h3>
+        📍 Calle 5 # 10-20, Popayán<br>
+        📞 <a href="tel:+576021234567">(602) 123 4567</a><br>
+        ✉️ <a href="mailto:ventas@novatech.co">ventas@novatech.co</a>
+      </address>
+    </div>
+    <p class="pie__copy">&copy; 2026 TecnoFix · Proyecto académico SENA · HTML5 y CSS3 puro con YT</p>
+  </footer>
+
+</body>
+</html>

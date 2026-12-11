@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo completo de productos tecnológicos con filtros.">
+  <title>TecnoFix</title>
+  <link rel="stylesheet" href="../Sytiles/Styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="encabezadoYT">
+      <a href="index.html" class="logo">Tecno<span>Fix</span></a>
+
+      <!-- Menu de tres lineas -->
+      <input type="checkbox" id="menu" class="menu-check">
+      <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
+
+      <nav class="nav" aria-label="Menú principal">
+        <ul class="nav-lista">
+          <li><a class="nav-enlace" href="./index.html">Inicio</a></li>
+          <li><a class="nav-enlace" href="./productos.html" aria-current="page">Productos</a></li>
+          <li><a class="nav-enlace" href="./nosostros.html">Nosotros</a></li>
+          <li><a class="nav-enlace" href="./contacto.html">Contacto</a></li>
+          <li><a class= "nav-enlace" href="./servicos.html">Servicios</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-pagina">
+      <div class="contenedor">
+        <p class="parrafo"><a href="index.html">Inicio</a> / Productos</p>
+        <h1>Catálogo de productos</h1>
+        <p>Filtra por categoría, precio o marca para encontrar tu producto ideal.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor catalogo">
+
+        <!--Creamos un formulario -->
+        <aside class="filtros" aria-label="Filtros del catálogo">
+          <form action="productos.html" method="get">
+            <div class="campo">
+              <label for="buscar">Buscar</label>
+              <input type="search" id="buscar" name="q" placeholder="Ej: audífonos">
+            </div>
+            <fieldset>
+              <legend>Categoría</legend>
+              <label><input type="checkbox" name="cat" value="portatiles"> Portátiles</label>
+              <label><input type="checkbox" name="cat" value="celulares"> Celulares</label>
+              <label><input type="checkbox" name="cat" value="audio"> Audio</label>
+              <label><input type="checkbox" name="cat" value="wearables"> Wearables</label>
+              <label><input type="checkbox" name="cat" value="gaming"> Gaming</label>
+              <label><input type="checkbox" name="cat" value="accesorios"> Accesorios</label>
+            </fieldset>
+
+            <fieldset>
+              <legend>Precio</legend>
+              <label><input type="radio" name="precio" value="0-500"> Hasta $500.000</label>
+              <label><input type="radio" name="precio" value="500-2000"> $500.000 a $2.000.000</label>
+              <label><input type="radio" name="precio" value="2000+"> Más de $2.000.000</label>
+            </fieldset>
+
+            <div class="campo">
+              <label for="orden">Ordenar por</label>
+              <select id="orden" name="orden">
+                <option value="relevancia">Relevancia</option>
+                <option value="menor">Menor precio</option>
+                <option value="mayor">Mayor precio</option>
+                <option value="nuevo">Más nuevos</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn--primario btn--bloque">Aplicar filtros (Subir)</button>
+            <button type="reset" class="btn btn--borde btn--bloque" style="margin-top:.5rem">Limpiar</button>
+          </form>
+        </aside>
+
+        <section aria-labelledby="titulo-resultados">
+          <h2 id="titulo-resultados">9 productos encontrados</h2>
+          <div class="YT">
+          <article class="producto">
+            <span class="etiqueta etiqueta--nuevo">Nuevo</span>
+            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Imagenes/Uno.png" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Portátiles</p>
+              <h3>Portátil UltraBook 14"</h3>
+              <p class="producto-precio">$3.299.000</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Imagenes/Dos.jpg" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Portátiles</p>
+              <h3>Portátil Gamer 16"</h3>
+              <p class="producto-precio">$5.799.000</p>
+          </article>
+          <article class="producto">
+            <span class="etiqueta">-14%</span>
+            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Imagenes/Tres.jpg" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Celulares</p>
+              <h3>Smartphone Nova X12</h3>
+              <p class="producto-precio"><del>$2.199.000</del>$1.899.000</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Imagenes/Cuatro.jpg" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Celulares</p>
+              <h3>Smartphone Lite A5</h3>
+              <p class="producto-precio">$799.000</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Imagenes/5.png" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Audio</p>
+              <h3>Audífonos inalámbricos Pro</h3>
+              <p class="producto-precio">$459.000</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Footer/Uno.png" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Audio</p>
+              <h3>Parlante Bluetooth Bass</h3>
+              <p class="producto-precio">$329.000</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto__imagen" aria-hidden="true"> <img src="../Assets/Footer/Dos.png" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Wearables</p>
+              <h3>Smartwatch Fit 3</h3>
+              <p class="producto-precio">$689.000</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Footer/Tres.png" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Gaming</p>
+              <h3>Control inalámbrico</h3>
+              <p class="producto-precio">$249.000</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen" aria-hidden="true"> <img src="../Assets/Footer/Cuatro.png" alt=""></figure>
+            <div class="producto-cuerpo">
+              <p class="producto-categoria">Accesorios</p>
+              <h3>Teclado mecánico RGB</h3>
+              <p class="producto-precio">$299.000</p>
+            </div>
+          </article>
+          </div>
+        </section>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class=" pie-pagina">
+      <section>
+        <h3>TecnoFIX</h3>
+        <p>Tecnología original con garantía y envíos a toda Colombia.</p>
+      </section>
+      <nav aria-label="Enlaces del pie">
+        <h3>Tienda</h3>
+        <ul>
+          <li><a href="./productos.html">Catálogo</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Enlaces de la empresa">
+        <h3>Empresa Tecnofix</h3>
+        <ul>
+          <li><a href="./nosostros.html">Nosotros</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./index.html">PageHome YT</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h3>Contáctanos</h3>
+        📍 Calle 5 # 10-20, Popayán<br>
+        📞 <a href="tel:+576021234567">(602) 123 4567</a><br>
+        ✉️ <a href="mailto:ventas@novatech.co">ventas@novatech.co</a>
+      </address>
+    </div>
+    <p class="pie-copy">&copy; 2026 TecnoFix · Proyecto académico SENA · HTML5 y CSS3 puro con YT</p>
+  </footer>
+
+</body>
+</html>

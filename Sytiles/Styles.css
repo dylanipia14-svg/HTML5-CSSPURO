@@ -1,7 +1,7 @@
 
 /*Paleta de colores con variables*/
 :root {
-  --azul-oscuro: #0B1F3A;   /* encabezado y pie de página */
+  --azul-oscuro: #082954;   /* encabezado y pie de página */
   --azul:        #1E88E5;   /* botones principales y enlaces */
   --azul-hover:  #1565C0;
   --turquesa:    #00C2A8;   /* detalles y precios */
@@ -58,8 +58,8 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .seccion { padding: 3rem 0; }
 .seccion--blanca { background-color: var(--blanco); }
 
-.seccion__titulo { text-align: center; }
-.seccion__subtitulo {
+.seccion-titulo { text-align: center; }
+.seccion-subtitulo {
   text-align: center;
   color: var(--gris);
   margin: -.5rem auto 2rem;
@@ -75,7 +75,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   z-index: 10;
 }
 
-.encabezado__barra {
+.encabezadoYT {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -93,32 +93,27 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .logo span { color: var(--turquesa); }
 .logo:hover { text-decoration: none; }
 
-.nav__lista {
+.nav-lista {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   gap: .3rem;
 }
 
-.nav__enlace {
+.nav-enlace {
   display: block;
   color: #CBD5E1;
   padding: .45rem .8rem;
   border-radius: 6px;
   font-weight: 500;
 }
-.nav__enlace:hover,
-.nav__enlace[aria-current="page"] {
+.nav-enlace:hover,
+.nav-enlace[aria-current="page"] {
   background-color: #1E3A5F;
   color: var(--blanco);
   text-decoration: none;
 }
 
-.nav__enlace--carrito {
-  background-color: var(--naranja);
-  color: var(--blanco);
-}
-.nav__enlace--carrito:hover { background-color: var(--naranja-hover); }
 
 /* Menú hamburguesa SIN JavaScript (truco del checkbox) */
 .menu-check { display: none; }
@@ -165,7 +160,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   color: var(--blanco);
   padding: 4.5rem 0;
 }
-.hero__contenido {
+.hero-contenido {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
   gap: 2rem;
@@ -173,7 +168,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 }
 .hero h1 { color: var(--blanco); font-size: 2.6rem; }
 .hero p { color: #DCE7F5; font-size: 1.1rem; margin-top: 1rem; }
-.hero__icono {
+.hero-icono {
   font-size: 9rem;
   text-align: center;
   filter: drop-shadow(0 10px 20px #00000055);
@@ -187,11 +182,11 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .banner-pagina h1 { color: var(--blanco); }
 .banner-pagina p { color: #CBD5E1; }
 
-.migas { font-size: .9rem; color: #94A3B8; margin-bottom: .5rem; }
-.migas a { color: var(--turquesa); }
+.parrafo { font-size: .9rem; color: #94A3B8; margin-bottom: .5rem; }
+.parrafo a { color: var(--turquesa); }
 
 /* estilos para las tarjetas categorias y productos- */
-.grilla {
+.YT {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 1.5rem;
@@ -207,7 +202,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   border-top: 4px solid var(--turquesa);
 }
 .categoria:hover { text-decoration: none; transform: translateY(-4px); transition: transform .2s; }
-.categoria__icono { font-size: 2.8rem; }
+.categoria-imagen { font-size: 2.8rem; }
 
 .producto {
   background-color: var(--blanco);
@@ -218,22 +213,22 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   flex-direction: column;
   position: relative;
 }
-.producto__imagen {
+.producto-imagen {
   background-color: #E3F2FD;
   font-size: 4.5rem;
   text-align: center;
   padding: 1.5rem 0;
 }
-.producto__cuerpo {
+.producto-cuerpo {
   padding: 1rem 1.2rem 1.3rem;
   display: flex;
   flex-direction: column;
   gap: .4rem;
   flex: 1;
 }
-.producto__categoria { font-size: .8rem; color: var(--gris); text-transform: uppercase; }
-.producto__precio { font-size: 1.3rem; font-weight: 700; color: var(--azul-oscuro); }
-.producto__precio del { font-size: .95rem; color: var(--gris); font-weight: 400; margin-right: .4rem; }
+.producto-categoria { font-size: .8rem; color: var(--gris); text-transform: uppercase; }
+.producto-precio { font-size: 1.3rem; font-weight: 700; color: var(--azul-oscuro); }
+.producto-precio del { font-size: .95rem; color: var(--gris); font-weight: 400; margin-right: .4rem; }
 .producto .btn { margin-top: auto; }
 
 .etiqueta {
@@ -278,10 +273,10 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .beneficios { background-color: var(--azul-oscuro); color: var(--blanco); }
 .beneficios h2, .beneficios h3 { color: var(--blanco); }
 .beneficio { text-align: center; padding: 1rem; }
-.beneficio__icono { font-size: 2.4rem; }
+.beneficio-icono { font-size: 2.4rem; }
 .beneficio p { color: #CBD5E1; }
 
-/* ---------- 9. Catálogo con filtros ---------- */
+
 .catalogo {
   display: grid;
   grid-template-columns: 260px 1fr;
@@ -300,7 +295,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .filtros legend { font-weight: 700; color: var(--azul-oscuro); margin-bottom: .4rem; }
 .filtros label { display: block; font-size: .95rem; margin-bottom: .2rem; cursor: pointer; }
 
-/* ---------- 10. Detalle de producto ---------- */
+/*  Detalle de producto */
 .detalle {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -320,7 +315,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .detalle form { display: flex; gap: 1rem; align-items: end; flex-wrap: wrap; margin-top: 1.2rem; }
 .detalle form .campo { margin-bottom: 0; width: 110px; }
 
-/* ---------- 11. Tablas ---------- */
+/*  Tablas*/
 .tabla {
   width: 100%;
   border-collapse: collapse;
@@ -336,13 +331,6 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .tabla tfoot td { font-weight: 700; background-color: #E3F2FD; }
 .tabla-scroll { overflow-x: auto; }
 
-/* ---------- 12. Carrito ---------- */
-.carrito {
-  display: grid;
-  grid-template-columns: 1fr 320px;
-  gap: 2rem;
-  align-items: start;
-}
 .resumen {
   background-color: var(--blanco);
   border-radius: var(--radio);
@@ -355,7 +343,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .resumen .total { font-size: 1.25rem; color: var(--azul-oscuro); border-top: 1px solid var(--borde); padding-top: .5rem; }
 .resumen .btn { margin-top: .6rem; }
 
-/* ---------- 13. Formularios ---------- */
+/* . Formularios  */
 .formulario {
   background-color: var(--blanco);
   padding: 2rem;
@@ -403,7 +391,7 @@ input:focus, select:focus, textarea:focus {
   box-shadow: 0 0 0 3px #1E88E533;
 }
 
-/* Validación visual nativa (sin JavaScript) */
+/* Validación visual nativa (sin JavaScript) esto tambien*/
 input:not(:placeholder-shown):invalid { border-color: var(--error); }
 input:not(:placeholder-shown):valid   { border-color: var(--exito); }
 
@@ -411,24 +399,24 @@ input:not(:placeholder-shown):valid   { border-color: var(--exito); }
 .ayuda { font-size: .85rem; color: var(--gris); }
 .texto-centro { text-align: center; }
 
-/* ---------- 14. Contacto ---------- */
+/*  Contacto */
 .contacto {
   display: grid;
   grid-template-columns: 1fr 1.4fr;
   gap: 2rem;
   align-items: start;
 }
-.contacto__info {
+.contacto-info {
   background-color: var(--azul-oscuro);
   color: var(--blanco);
   border-radius: var(--radio);
   padding: 2rem;
 }
-.contacto__info h2 { color: var(--blanco); }
-.contacto__info address { font-style: normal; line-height: 2; }
-.contacto__info a { color: var(--turquesa); }
+.contacto-info h2 { color: var(--blanco); }
+.contacto-info address { font-style: normal; line-height: 2; }
+.contacto-info a { color: var(--turquesa); }
 
-/* ---------- 15. Nosotros ---------- */
+/*  Nosotros  */
 .tarjeta {
   background-color: var(--blanco);
   border-radius: var(--radio);
@@ -448,31 +436,7 @@ input:not(:placeholder-shown):valid   { border-color: var(--exito); }
 }
 .miembro p { color: var(--gris); font-size: .9rem; }
 
-/* ---------- 16. Ofertas ---------- */
-.contador {
-  background-color: var(--naranja);
-  color: var(--blanco);
-  text-align: center;
-  padding: 1rem;
-  font-weight: 700;
-  font-size: 1.1rem;
-}
-
-/* ---------- 17. Confirmación / mensajes ---------- */
-.mensaje {
-  max-width: 620px;
-  margin: 0 auto;
-  text-align: center;
-  background-color: var(--blanco);
-  padding: 2.5rem 2rem;
-  border-radius: var(--radio);
-  box-shadow: var(--sombra);
-  border-top: 6px solid var(--exito);
-}
-.mensaje__icono { font-size: 4rem; }
-.mensaje .grupo-botones { justify-content: center; }
-
-/* Detalles / acordeón nativo de HTML5 */
+/* Detalles acordeón nativo de HTML5  profe esta parte la agregue de su documento*/
 details {
   background-color: var(--blanco);
   border-radius: var(--radio);
@@ -483,14 +447,14 @@ details {
 summary { font-weight: 700; cursor: pointer; color: var(--azul-oscuro); }
 details p { margin-top: .6rem; color: var(--gris); }
 
-/* ---------- 18. Pie de página ---------- */
+/* Pie de página  */
 .pie {
   background-color: var(--azul-oscuro);
   color: #CBD5E1;
   padding: 2.5rem 0 1rem;
   margin-top: 3rem;
 }
-.pie__grilla {
+.pie-pagina {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 2rem;
@@ -500,7 +464,7 @@ details p { margin-top: .6rem; color: var(--gris); }
 .pie ul { list-style: none; }
 .pie a { color: #CBD5E1; }
 .pie a:hover { color: var(--turquesa); }
-.pie__copy {
+.pie-copy {
   text-align: center;
   border-top: 1px solid #1E3A5F;
   margin-top: 2rem;
@@ -508,23 +472,3 @@ details p { margin-top: .6rem; color: var(--gris); }
   font-size: .85rem;
 }
 
-/* ---------- 19. Diseño responsivo ---------- */
-@media (max-width: 900px) {
-  .hero__contenido,
-  .video,
-  .detalle,
-  .carrito,
-  .catalogo,
-  .contacto { grid-template-columns: 1fr; }
-  .hero__icono { font-size: 6rem; }
-  .filtros { position: static; }
-}
-
-@media (max-width: 768px) {
-  .menu-boton { display: block; }
-  .nav { display: none; width: 100%; }
-  .menu-check:checked ~ .nav { display: block; }
-  .nav__lista { flex-direction: column; }
-  .fila { grid-template-columns: 1fr; }
-  h1, .hero h1 { font-size: 1.8rem; }
-}
