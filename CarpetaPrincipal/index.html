@@ -16,67 +16,62 @@
     <div class="contenedor encabezado__barra">
       <a href="index.html" class="logo">Tecno<span>Fix</span></a>
 
-      <!-- Menú hamburguesa con CSS puro: el checkbox abre/cierra el menú en móvil -->
+      <!-- Menú hamburguesa con CSS puro -->
       <input type="checkbox" id="menu" class="menu-check">
       <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
 
       <nav class="nav" aria-label="Menú principal">
         <ul class="nav__lista">
           <li><a class="nav__enlace" href="./index.html" aria-current="page">Inicio</a></li>
-          <li><a class="nav__enlace" href="./nosostros.html">Productos</a></li>
-          <li><a class="nav__enlace" href="./productos.html">Ofertas</a></li>
-          <li><a class="nav__enlace" href="./servicos.html">Nosotros</a></li>
+          <li><a class="nav__enlace" href="./nosostros.html">Nosotros</a></li>
+          <li><a class="nav__enlace" href="./servicos.html">Servicios</a></li>
           <li><a class="nav__enlace" href="./contacto.html">Contacto</a></li>
-          <li><a class="nav__enlace" href="login.html">Ingresar</a></li>
-          <li><a class="nav__enlace nav__enlace--carrito" href="carrito.html">🛒 Carrito (2)</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- SECCIÓN 1: Banner principal -->
+   <!--Creamos la primera sección en el banner-->
     <section class="hero">
       <div class="contenedor hero__contenido">
         <div>
           <h1>La tecnología que necesitas, al precio que buscas</h1>
-          <p>Portátiles, celulares, audio y accesorios originales con garantía oficial y envío gratis en compras superiores a $300.000.</p>
+          <p>Portátiles, celulares, audio y accesorios originales con garantía oficial y envío gratis en compras superiores a $300.000. <br>
+        Y ayuda de mantenimiento acomputadoras y de mas accesorios de T.</p>
           <div class="grupo-botones">
-            <a href="productos.html" class="btn btn--acento">Ver catálogo</a>
-            <a href="ofertas.html" class="btn btn--claro">Ofertas de la semana</a>
+            <a href="./productos.html" class="btn btn--acento">Ver catálogo</a>
+            <a href="./servicos.html" class="btn btn--claro">Servicios</a>
           </div>
         </div>
-        <div class="hero__icono" aria-hidden="true">💻</div>
+        <div class="hero__icono" aria-hidden="true"><img src="../Assets/Imagenes/5.png" alt=""></div>
       </div>
     </section>
-
-    <!-- SECCIÓN 2: Categorías -->
+<!--Creamos la seguna sección-->
     <section class="seccion" id="categorias">
       <div class="contenedor">
         <h2 class="seccion__titulo">Compra por categoría</h2>
         <p class="seccion__subtitulo">Encuentra rápidamente lo que buscas.</p>
         <div class="grilla">
-          <a href="productos.html" class="categoria"><div class="categoria__icono">💻</div><h3>Portátiles</h3><p>32 productos</p></a>
-          <a href="productos.html" class="categoria"><div class="categoria__icono">📱</div><h3>Celulares</h3><p>45 productos</p></a>
-          <a href="productos.html" class="categoria"><div class="categoria__icono">🎧</div><h3>Audio</h3><p>28 productos</p></a>
-          <a href="productos.html" class="categoria"><div class="categoria__icono">🎮</div><h3>Gaming</h3><p>19 productos</p></a>
+          <a href="productos.html" class="categoria"><div class="categoria__icono"><img src="../Assets/Imagenes/Uno.png" alt=""></div><h3>Portátiles</h3><p>32 productos</p></a>
+          <a href="productos.html" class="categoria"><div class="categoria__icono"><img src="../Assets/Imagenes/Dos.jpg" alt=""></div><h3>Celulares</h3><p>45 productos</p></a>
+          <a href="productos.html" class="categoria"><div class="categoria__icono"><img src="../Assets/Imagenes/Tres.jpg" alt=""></div><h3>Audio</h3><p>28 productos</p></a>
+          <a href="productos.html" class="categoria"><div class="categoria__icono"><img src="../Assets/Imagenes/Cuatro.jpg" alt=""></div><h3>Gaming</h3><p>19 productos</p></a>
         </div>
       </div>
     </section>
 
-    <!-- SECCIÓN 3: Video promocional -->
+   <!-- Creamos la tercer sección y agregamos un video-->
     <section class="seccion seccion--blanca" id="video">
       <div class="contenedor video">
         <figure>
-          <!-- Etiqueta <video> de HTML5. El navegador usa la primera fuente que encuentre:
-               1) el video local de la carpeta assets/video (si el aprendiz lo agrega)
-               2) un video de ejemplo de libre uso (CC0) publicado por MDN -->
+          <!-- Etiqueta <video> de HTML5. -->
           <video controls muted preload="metadata" width="640">
-            <source src="assets/video/promo.mp4" type="video/mp4">
-            <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+            <source src="../Assets/Grabación de pantalla 2026-07-31 212756.mp4" type="video/mp4">
+            <source src=" https://youtu.be/EEK5LBMGPvY?list=RDEEK5LBMGPvY" type="video/mp4">
             Tu navegador no soporta la etiqueta de video.
           </video>
-          <figcaption>Video promocional de NovaTech Store.</figcaption>
+          <figcaption>Video promocional de TecnoFix.</figcaption>
         </figure>
         <article>
           <h2>¿Por qué comprar en NovaTech?</h2>
@@ -87,7 +82,7 @@
             <li>Pago contra entrega en Popayán y Cali</li>
             <li>Asesoría técnica gratuita</li>
           </ul>
-          <a href="nosotros.html" class="btn btn--borde">Conócenos</a>
+          <a href="./nosostros.html" class="btn btn--borde">Conócenos</a>
         </article>
       </div>
     </section>
@@ -100,58 +95,66 @@
         <div class="grilla">
           <article class="producto">
             <span class="etiqueta etiqueta--nuevo">Nuevo</span>
-            <figure class="producto__imagen" aria-hidden="true">💻</figure>
+            <figure class="producto__imagen" aria-hidden="true"><img src="../Assets/Productos/assets/Five.png" alt=""></figure>
             <div class="producto__cuerpo">
               <p class="producto__categoria">Portátiles</p>
               <h3>Portátil UltraBook 14"</h3>
               <p class="producto__precio">$3.299.000</p>
-              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+              <a href="./productos.html" class="btn btn--primario">Ver detalle</a>
             </div>
           </article>
           <article class="producto">
             <span class="etiqueta">-14%</span>
-            <figure class="producto__imagen" aria-hidden="true">📱</figure>
+            <figure class="producto__imagen" aria-hidden="true"><img src="../Assets/Productos/assets/primaria.png" alt=""></figure>
             <div class="producto__cuerpo">
               <p class="producto__categoria">Celulares</p>
               <h3>Smartphone Nova X12</h3>
               <p class="producto__precio"><del>$2.199.000</del>$1.899.000</p>
-              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+              <a href="./productos.html" class="btn btn--primario">Ver detalle</a>
             </div>
           </article>
           <article class="producto">
-            <figure class="producto__imagen" aria-hidden="true">🎧</figure>
+            <figure class="producto__imagen" aria-hidden="true"><img src="../Assets/Productos/assets/secundaria.png" alt=""></figure>
             <div class="producto__cuerpo">
               <p class="producto__categoria">Audio</p>
               <h3>Audífonos inalámbricos Pro</h3>
               <p class="producto__precio">$459.000</p>
-              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+              <a href="./productos.html" class="btn btn--primario">Ver detalle</a>
             </div>
           </article>
           <article class="producto">
-            <figure class="producto__imagen" aria-hidden="true">⌚</figure>
+            <figure class="producto__imagen" aria-hidden="true"><img src="../Assets/Productos/assets/six.png" alt=""></figure>
             <div class="producto__cuerpo">
-              <p class="producto__categoria">Wearables</p>
-              <h3>Smartwatch Fit 3</h3>
+              <p class="producto__categoria">Tenología</p>
+              <h3>Audifonos</h3>
               <p class="producto__precio">$689.000</p>
-              <a href="detalle.html" class="btn btn--primario">Ver detalle</a>
+              <a href="./productos.html" class="btn btn--primario">Ver detalle</a>
             </div>
           </article>
         </div>
         <div class="grupo-botones" style="justify-content:center">
-          <a href="productos.html" class="btn btn--primario">Ver todos los productos</a>
+          <a href="./productos.html" class="btn btn--primario">Ver todos los productos</a>
         </div>
       </div>
     </section>
 
-    <!-- SECCIÓN 5: Beneficios -->
+   <!--Obten tus beneficios -->
     <section class="seccion beneficios">
       <div class="contenedor">
         <h2 class="seccion__titulo">Compra con confianza</h2>
         <div class="grilla">
-          <article class="beneficio"><div class="beneficio__icono">🚚</div><h3>Envío gratis</h3><p>En compras superiores a $300.000.</p></article>
-          <article class="beneficio"><div class="beneficio__icono">🛡️</div><h3>Garantía</h3><p>12 meses en todos los productos.</p></article>
-          <article class="beneficio"><div class="beneficio__icono">💳</div><h3>Pago seguro</h3><p>Tarjeta, PSE o contra entrega.</p></article>
-          <article class="beneficio"><div class="beneficio__icono">💬</div><h3>Soporte</h3><p>Atención de lunes a sábado.</p></article>
+          <article class="beneficio"><div class="beneficio__icono"><img src="../Assets/Footer/Uno.png" alt=""></div>
+            <h3>Envío gratis</h3>
+            <p>En compras superiores a $300.000.</p></article>
+          <article class="beneficio"><div class="beneficio__icono"><img src="../Assets/Footer/Dos.png" alt=""></div>
+            <h3>Garantía</h3>
+            <p>12 meses en todos los productos.</p></article>
+          <article class="beneficio"><div class="beneficio__icono"><img src="../Assets/Footer/Tres.png" alt=""></div>
+            <h3>Pago seguro</h3>
+            <p>Tarjeta, PSE o contra entrega.</p></article>
+          <article class="beneficio"><div class="beneficio__icono"><img src="../Assets/Imagenes/Cuatro.jpg" alt=""></div>
+            <h3>Soporte</h3>
+            <p>Atención de lunes a sábado.</p></article>
         </div>
       </div>
     </section>
@@ -160,23 +163,22 @@
   <footer class="pie">
     <div class="contenedor pie__grilla">
       <section>
-        <h3>NovaTech Store</h3>
+        <h3>TecnoFix</h3>
         <p>Tecnología original con garantía y envíos a toda Colombia.</p>
       </section>
       <nav aria-label="Enlaces del pie">
         <h3>Tienda</h3>
         <ul>
-          <li><a href="productos.html">Catálogo</a></li>
-          <li><a href="ofertas.html">Ofertas</a></li>
-          <li><a href="carrito.html">Mi carrito</a></li>
+          <li><a href="./productos.html">Catálogo</a></li>
+          
         </ul>
       </nav>
       <nav aria-label="Enlaces de la empresa">
-        <h3>Empresa</h3>
+        <h3>Quieres Saber Mas De Nosotros haz click</h3>
         <ul>
-          <li><a href="nosotros.html">Nosotros</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-          <li><a href="registro.html">Crear cuenta</a></li>
+          <li><a href="./nosostros.html">Nosotros</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          
         </ul>
       </nav>
       <address>
@@ -186,7 +188,7 @@
         ✉️ <a href="mailto:ventas@novatech.co">ventas@novatech.co</a>
       </address>
     </div>
-    <p class="pie__copy">&copy; 2026 NovaTech Store · Proyecto académico SENA · HTML5 y CSS3 puro</p>
+    <p class="pie__copy">&copy; 2026 TecnoFenix· Proyecto académico SENA · HTML5 y CSS3 puro</p>
   </footer>
 
 </body>

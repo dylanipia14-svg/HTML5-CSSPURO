@@ -1,5 +1,5 @@
 
-/* ---------- 1. Paleta de colores (variables) ---------- */
+/*Paleta de colores con variables*/
 :root {
   --azul-oscuro: #0B1F3A;   /* encabezado y pie de página */
   --azul:        #1E88E5;   /* botones principales y enlaces */
@@ -20,7 +20,7 @@
   --ancho-max: 1150px;
 }
 
-/* ---------- 2. Reset básico ---------- */
+/* Reset básico  */
 *,
 *::before,
 *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -66,7 +66,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   max-width: 650px;
 }
 
-/* ---------- 3. Encabezado y navegación ---------- */
+/* Encabezado y la navegación */
 .encabezado {
   background-color: var(--azul-oscuro);
   color: var(--blanco);
@@ -129,7 +129,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   color: var(--blanco);
 }
 
-/* ---------- 4. Botones ---------- */
+/*Estilos para botones  */
 .btn {
   display: inline-block;
   padding: .7rem 1.4rem;
@@ -159,7 +159,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 
 .grupo-botones { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1.5rem; }
 
-/* ---------- 5. Banner principal (hero) ---------- */
+/* para el banner principal */
 .hero {
   background: linear-gradient(135deg, #0B1F3A 0%, #1E88E5 100%);
   color: var(--blanco);
@@ -190,7 +190,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 .migas { font-size: .9rem; color: #94A3B8; margin-bottom: .5rem; }
 .migas a { color: var(--turquesa); }
 
-/* ---------- 6. Tarjetas (categorías y productos) ---------- */
+/* estilos para las tarjetas categorias y productos- */
 .grilla {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
@@ -249,7 +249,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
 }
 .etiqueta--nuevo { background-color: var(--turquesa); }
 
-/* ---------- 7. Video ---------- */
+/* Para los videos */
 .video {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
@@ -274,7 +274,7 @@ h3 { font-size: 1.15rem; margin-bottom: .4rem; }
   font-weight: 700;
 }
 
-/* ---------- 8. Beneficios ---------- */
+/* Parte footer beneficios*/
 .beneficios { background-color: var(--azul-oscuro); color: var(--blanco); }
 .beneficios h2, .beneficios h3 { color: var(--blanco); }
 .beneficio { text-align: center; padding: 1rem; }
