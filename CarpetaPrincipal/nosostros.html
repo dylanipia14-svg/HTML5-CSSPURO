@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!--
+  RF10 - Nosotros: presentar la historia, misión, visión, valores y equipo de la tienda.
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Historia, misión, visión y equipo de NovaTech Store.">
+  <title>TenoFix</title>
+  <link rel="stylesheet" href="./nosostros.html">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__barra">
+      <a href="index.html" class="logo">Tecno<span>Fix</span></a>
+
+      <!-- Menú hamburguesa con CSS puro: el checkbox abre/cierra el menú en móvil -->
+      <input type="checkbox" id="menu" class="menu-check">
+      <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
+
+      <nav class="nav" aria-label="Menú principal">
+        <ul class="nav__lista">
+          <li><a class="nav__enlace" href="index.html">Inicio</a></li>
+          <li><a class="nav__enlace" href="productos.html">Productos</a></li>
+          <li><a class="nav__enlace" href="ofertas.html">Ofertas</a></li>
+          <li><a class="nav__enlace" href="nosotros.html" aria-current="page">Nosotros</a></li>
+          <li><a class="nav__enlace" href="contacto.html">Contacto</a></li>
+          <li><a class="nav__enlace" href="login.html">Ingresar</a></li>
+          <li><a class="nav__enlace nav__enlace--carrito" href="carrito.html">🛒 Carrito (2)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner-pagina">
+      <div class="contenedor">
+        <p class="migas"><a href="index.html">Inicio</a> / Nosotros</p>
+        <h1>Sobre nosotros</h1>
+        <p>Tecnología con sentido caucano desde 2019.</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <article class="tarjeta">
+          <h2>Nuestra historia</h2>
+          <p>TenoFix nació en 2018 como un pequeño local de reparación de celulares en Popayán. Hoy somos una tienda en línea que vende tecnología original en todo el suroccidente colombiano.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion seccion--blanca">
+      <div class="contenedor grilla">
+        <article class="tarjeta tarjeta--borde">
+          <h3>🎯 Misión</h3>
+          <p>Acercar la tecnología a estudiantes, hogares y emprendedores con precios justos y asesoría honesta.</p>
+        </article>
+        <article class="tarjeta tarjeta--borde">
+          <h3>🔭 Visión</h3>
+          <p>Ser en 2030 la tienda de tecnología en línea más confiable del suroccidente colombiano.</p>
+        </article>
+        <article class="tarjeta tarjeta--borde">
+          <h3>🤝 Valores</h3>
+          <p>Honestidad, servicio, innovación y compromiso con la región.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor">
+        <h2 class="seccion__titulo">Nuestro equipo</h2>
+        <div class="grilla">
+          <article class="tarjeta miembro"><div class="miembro__avatar">👩‍💼</div><h3>Andrea Muñoz</h3><p>Gerente general</p></article>
+          <article class="tarjeta miembro"><div class="miembro__avatar">👨‍💻</div><h3>Carlos Ruiz</h3><p>Desarrollador web</p></article>
+          <article class="tarjeta miembro"><div class="miembro__avatar">👩‍🔧</div><h3>Paola Díaz</h3><p>Soporte técnico</p></article>
+          <article class="tarjeta miembro"><div class="miembro__avatar">👨‍💼</div><h3>Julián Erazo</h3><p>Ventas</p></article>
+        </div>
+        <div class="grupo-botones" style="justify-content:center">
+          <a href="contacto.html" class="btn btn--primario">Trabaja con nosotros</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__grilla">
+      <section>
+        <h3>NovaTech Store</h3>
+        <p>Tecnología original con garantía y envíos a toda Colombia.</p>
+      </section>
+      <nav aria-label="Enlaces del pie">
+        <h3>Tienda</h3>
+        <ul>
+          <li><a href="productos.html">Catálogo</a></li>
+          <li><a href="ofertas.html">Ofertas</a></li>
+          <li><a href="carrito.html">Mi carrito</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Enlaces de la empresa">
+        <h3>Empresa</h3>
+        <ul>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="registro.html">Crear cuenta</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h3>Contáctanos</h3>
+        📍 Calle 7 # 10-20, Popayán<br>
+        📞 <a href="tel:+576021234567">(321)8035218</a><br>
+        ✉️ <a href="mailto:ventas@novatech.co">ventas@novatech.co</a>
+      </address>
+    </div>
+    <p class="pie__copy">&copy; 2026 TecnoFix· Proyecto académico SENA · HTML5 y CSS3 puro</p>
+  </footer>
+
+</body>
+</html>
