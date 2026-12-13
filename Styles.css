@@ -1,7 +1,7 @@
 
 /*Paleta de colores con variables*/
 :root {
-  --azul-oscuro: #082954;   /* encabezado y pie de página */
+  --navbar: #0b1f3a;   /* encabezado y pie de página */
   --azul:        #1E88E5;   /* botones principales y enlaces */
   --azul-hover:  #1565C0;
   --turquesa:    #00C2A8;   /* detalles y precios */
@@ -16,7 +16,7 @@
   --error:       #E53935;
 
   --radio: 10px;
-  --sombra: 0 4px 14px #0B1F3A1A; /* hex con transparencia (8 dígitos) */
+  --sombra: 0 4px 14px #D0D7E2; /* hex con transparencia (8 dígitos) */
   --ancho-max: 1150px;
 }
 

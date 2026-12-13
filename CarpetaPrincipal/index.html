@@ -3,189 +3,151 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tienda de tecnología: portátiles, celulares, audio y accesorios.">
-  <title>TecnoFix</title>
+  <meta name="description" content="TecnoFix: reparación de computadores, portátiles y celulares en Popayán.">
+  <title>TecnoFix | Inicio</title>
+
   <link rel="stylesheet" href="../Sytiles/Styles.css">
 </head>
 <body>
-
+  <!--Cuadramos el logo y el eslogan--> 
   <header class="encabezado">
     <div class="contenedor encabezadoYT">
       <a href="index.html" class="logo">Tecno<span>Fix</span></a>
-
-      <!-- Menú hamburguesa con CSS puro -->
-      <input type="checkbox" id="menu" class="menu-check">
-      <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
-
-      <nav class="nav" aria-label="Menú principal">
-        <ul class="nav-lista">
-          <li><a class="nav-enlace" href="./index.html" aria-current="page">Inicio</a></li>
-          <li><a class="nav-enlace" href="./nosostros.html">Nosotros</a></li>
-          <li><a class="nav-enlace" href="./servicos.html">Servicios</a></li>
-          <li><a class="nav-enlace" href="./contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
+      <p class="eslogan">Reparamos tu tecnología, recuperamos tu tiempo</p>
     </div>
   </header>
-
+  <!--Navbar todos los enlaces para movernos en las paginas-->
+    <nav class="navbar" aria-label="Menú principal">
+    <ul class="nav-lista">
+      <li><a class="nav-enlace" href="index.html" aria-current="page">Inicio</a></li>
+      <li><a class="nav-enlace" href="servicos.html">Servicios</a></li>
+      <li><a class="nav-enlace" href="productos.html">Productos</a></li>
+      <li><a class="nav-enlace" href="nosostros.html">Nosotros</a></li>
+      <li><a class="nav-enlace" href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
   <main>
-   <!--Creamos la primera sección en el banner-->
+    <!--Creamos la primera sección  -->
     <section class="hero">
       <div class="contenedor hero-contenido">
         <div>
-          <h1>La tecnología que necesitas, al precio que buscas</h1>
-          <p>Portátiles, celulares, audio y accesorios originales con garantía oficial y envío gratis en compras superiores a $300.000. <br>
-           Y ayuda de mantenimiento acomputadoras y de mas accesorios de Tecnología.</p>
+        <h1>Bienvenido a TecnoFix</h1>
+        <p>Reparamos computadores, portátiles y celulares en Popayán. Diagnóstico gratis y garantía en cada servicio.</p>
           <div class="grupo-botones">
-            <a href="./productos.html" class="btn btn--acento">Ver catálogo</a>
-            <a href="./servicos.html" class="btn btn--claro">Servicios</a>
+            <a href="contacto.html" class="btn btn--acento">Agendar revisión</a>
+            <a href="servicos.html" class="btn btn--claro">Ver todos los servicios</a>
           </div>
         </div>
-        <div class="icono" aria-hidden="true"><img src="../Assets/Imagenes/5.png" alt=""></div>
+        <figure class="hero-icono">
+         <img src="../Assets/Imagenes/5.png" alt="Pantalla con código de programación">
+        </figure>
       </div>
     </section>
-<!--Creamos la seguna sección-->
-    <section class="seccion" id="categorias">
+
+    <!--Creamos una segunda seccion -->
+    <section class="seccion" id="servicios-destacados">
       <div class="contenedor">
-        <h2 class="seccion-titulo">Compra por categoría</h2>
-        <p class="seccion-subtitulo">Encuentra rápidamente lo que buscas.</p>
+        <h2 class="seccion-titulo">Servicios destacados</h2>
+        <p class="seccion-subtitulo">Lo que más nos piden nuestros clientes.</p>
         <div class="YT">
-          <a href="productos.html" class="categoria"><div class="categoria-imagen"><img src="../Assets/Imagenes/Uno.png" alt=""></div><h3>Portátiles</h3><p>32 productos</p></a>
-          <a href="productos.html" class="categoria"><div class="categoria-imagen"><img src="../Assets/Imagenes/Dos.jpg" alt=""></div><h3>Celulares</h3><p>45 productos</p></a>
-          <a href="productos.html" class="categoria"><div class="categoria-imagen"><img src="../Assets/Imagenes/Tres.jpg" alt=""></div><h3>Audio</h3><p>28 productos</p></a>
-          <a href="productos.html" class="categoria"><div class="categoria-imagen"><img src="../Assets/Imagenes/Cuatro.jpg" alt=""></div><h3>Gaming</h3><p>19 productos</p></a>
+          <article class="producto">
+            <figure class="producto-imagen">
+              <img src="../Assets/Imagenes/Cuatro.jpg" alt="Técnico revisando un computador">
+            </figure>
+            <div class="producto-cuerpo">
+              <h3>Mantenimiento de computadores</h3>
+              <p>Limpieza interna, cambio de pasta térmica y optimización del sistema.</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen">
+              <img src="../Assets/Productos/assets/six.png" alt="Técnico trabajando en un equipo">
+            </figure>
+            <div class="producto-cuerpo">
+              <h3>Reparación de celulares</h3>
+              <p>Cambio de pantalla, batería y puerto de carga.</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen">
+              <img src="../Assets/Imagenes/Tres.jpg" alt="Persona instalando programas en un portátil">
+            </figure>
+            <div class="producto-cuerpo">
+              <h3>Formateo e instalación</h3>
+              <p>Instalamos el sistema operativo, los programas y hacemos copias de seguridad.</p>
+            </div>
+          </article>
+        </div>
+        <div class="grupo-botones centrado">
+          <a href="servicos.html" class="btn btn--primario">Ver todos los servicios</a>
         </div>
       </div>
     </section>
 
-   <!-- Creamos la tercer sección y agregamos un video-->
+    <!--Creamos esta seccion para el contenido del video-->
     <section class="seccion seccion--blanca" id="video">
       <div class="contenedor video">
         <figure>
-          <!-- Etiqueta <video> de HTML5. -->
-          <video controls muted preload="metadata" width="640">
+          <video controls preload="metadata">
             <source src="../Assets/Grabación de pantalla 2026-07-31 212756.mp4" type="video/mp4">
-            <source src=" https://youtu.be/EEK5LBMGPvY?list=RDEEK5LBMGPvY" type="video/mp4">
-            Tu navegador no soporta la etiqueta de video.
+            Tu navegador no puede reproducir este video.
           </video>
           <figcaption>Video promocional de TecnoFix.</figcaption>
         </figure>
-        <article>
-          <h2>¿Por qué comprar en NovaTech?</h2>
-          <p>Somos una tienda caucana con más de 8 años acercando la tecnología a estudiantes, hogares y empresas.</p>
+        <!--Creamos un aside para agregarle información complementaria sobre el video-->
+        <aside>
+          <h2>¿Por qué elegirnos?</h2>
           <ul class="lista-check">
-            <li>Productos 100% originales</li>
-            <li>Garantía oficial de 12 meses</li>
-            <li>Pago contra entrega en Popayán y Cali</li>
-            <li>Asesoría técnica gratuita</li>
+            <li>Diagnóstico gratis</li>
+            <li>Garantía de 3 meses en reparaciones</li>
+            <li>Repuestos originales</li>
+            <li>Atención por WhatsApp y en el taller</li>
           </ul>
-          <a href="./nosostros.html" class="btn btn--borde">Conócenos</a>
-        </article>
+          <a href="nosostros.html" class="btn btn--borde">Conócenos</a>
+        </aside>
       </div>
     </section>
 
-   <!--Productos destacados -->
-    <section class="seccion" id="destacados">
-      <div class="contenedor">
-        <h2 class="seccion-titulo">Productos destacados</h2>
-        <p class="seccion-subtitulo">Lo más vendido del mes.</p>
-        <div class="YT">
-          <article class="producto">
-            <span class="etiqueta etiqueta--nuevo">Nuevo</span>
-            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Productos/assets/Five.png" alt=""></figure>
-            <div class="producto-cuerpo">
-              <p class="producto-categoria">Portátiles</p>
-              <h3>Portátil UltraBook 14"</h3>
-              <p class="producto-precio">$3.299.000</p>
-              <a href="./productos.html" class="btn btn--primario">Ver detalle</a>
-            </div>
-          </article>
-          <article class="producto">
-            <span class="etiqueta">-14%</span>
-            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Productos/assets/primaria.png" alt=""></figure>
-            <div class="producto-cuerpo">
-              <p class="producto-categoria">Celulares</p>
-              <h3>Smartphone Nova X12</h3>
-              <p class="producto-precio"><del>$2.199.000</del>$1.899.000</p>
-              <a href="./productos.html" class="btn btn--primario">Ver detalle</a>
-            </div>
-          </article>
-          <article class="producto">
-            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Productos/assets/secundaria.png" alt=""></figure>
-            <div class="producto-cuerpo">
-              <p class="producto-categoria">Audio</p>
-              <h3>Audífonos inalámbricos Pro</h3>
-              <p class="producto-precio">$459.000</p>
-              <a href="./productos.html" class="btn btn--primario">Ver detalle</a>
-            </div>
-          </article>
-          <article class="producto">
-            <figure class="producto-imagen" aria-hidden="true"><img src="../Assets/Productos/assets/six.png" alt=""></figure>
-            <div class="producto-cuerpo">
-              <p class="producto-categoria">Tenología</p>
-              <h3>Audifonos</h3>
-              <p class="producto-precio">$689.000</p>
-              <a href="./productos.html" class="btn btn--primario">Ver detalle</a>
-            </div>
-          </article>
-        </div>
-        <div class="grupo-botones" style="justify-content:center">
-          <a href="./productos.html" class="btn btn--primario">Ver todos los productos</a>
-        </div>
-      </div>
-    </section>
-
-   <!--Obten tus beneficios -->
+    <!--los beneficios de trabajar con n-->
     <section class="seccion beneficios">
       <div class="contenedor">
-        <h2 class="seccion-titulo">Compra con confianza</h2>
+        <h2 class="seccion-titulo">Trabajamos con confianza</h2>
         <div class="YT">
-          <article class="beneficio"><div class="beneficio-icono"><img src="../Assets/Footer/Uno.png" alt=""></div>
-            <h3>Envío gratis</h3>
-            <p>En compras superiores a $300.000.</p></article>
-          <article class="beneficio"><div class="beneficio-icono"><img src="../Assets/Footer/Dos.png" alt=""></div>
+          <article class="beneficio">
+            <figure class="beneficio-icono"><img src="../Assets/Footer/Dos.png" alt=""></figure>
             <h3>Garantía</h3>
-            <p>12 meses en todos los productos.</p></article>
-          <article class="beneficio"><div class="beneficio-icono"><img src="../Assets/Footer/Tres.png" alt=""></div>
+            <p>3 meses en todas las reparaciones.</p>
+          </article>
+          <article class="beneficio">
+            <figure class="beneficio-icono"><img src="../Assets/Footer/Tres.png" alt=""></figure>
             <h3>Pago seguro</h3>
-            <p>Tarjeta, PSE o contra entrega.</p></article>
-          <article class="beneficio"><div class="beneficio-icono"><img src="../Assets/Imagenes/Cuatro.jpg" alt=""></div>
+            <p>Efectivo, transferencia o Nequi.</p>
+          </article>
+          <article class="beneficio">
+            <figure class="beneficio-icono"><img src="../Assets/Footer/Cuatro.png" alt=""></figure>
             <h3>Soporte</h3>
-            <p>Atención de lunes a sábado.</p></article>
+            <p>Atención de lunes a sábado.</p>
+          </article>
         </div>
       </div>
     </section>
-  </main>
 
+  </main>
+    <!-- Creamos el footer  -->
   <footer class="pie">
-    <div class="pie-pagina">
+    <div class="contenedor pie-pagina">
       <section>
         <h3>TecnoFix</h3>
-        <p>Tecnología original con garantía y envíos a toda Colombia.</p>
+        <p>Taller de servicio técnico en Popayán: computadores, portátiles y celulares.</p>
       </section>
-      <nav aria-label="Enlaces del pie">
-        <h3>Tienda</h3>
-        <ul>
-          <li><a href="./productos.html">Catálogo</a></li>
-          
-        </ul>
-      </nav>
-      <nav aria-label="Enlaces de la empresa">
-        <h3>Quieres Saber Mas De Nosotros haz click</h3>
-        <ul>
-          <li><a href="./nosostros.html">Nosotros</a></li>
-          <li><a href="./contacto.html">Contacto</a></li>
-          
-        </ul>
-      </nav>
       <address>
         <h3>Contáctanos</h3>
         📍 Calle 5 # 10-20, Popayán<br>
-        📞 <a href="tel:+576021234567">(602) 123 4567</a><br>
-        ✉️ <a href="mailto:ventas@novatech.co">ventas@novatech.co</a>
+        📞 <a href="tel:+573218035218">321 803 5218</a><br>
+        ✉️ <a href="mailto:contacto@tecnofix.co">contacto@tecnofix.co</a>
       </address>
     </div>
-    <p class="pie__copy">&copy; 2026 TecnoFenix· Proyecto académico SENA · HTML5 y CSS3 puro</p>
+    <p class="pie-copy">&copy; 2026 TecnoFix. Todos los derechos reservados   YT.</p>
   </footer>
 
 </body>
