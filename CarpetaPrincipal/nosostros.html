@@ -11,25 +11,23 @@
   <link rel="stylesheet" href="../Sytiles/Styles.css">
 </head>
 <body>
-
+<!--Cuadramos el logo y el eslogan-->
   <header class="encabezado">
-    <div class="contenedor encabezado-barra">
-      <a href="index.html" class="logo">Tecno<span>Fix</span></a>
-
-      <!-- Menú hamburguesa con CSS puro-->
-      <input type="checkbox" id="menu" class="menu-check">
-      <label for="menu" class="menu-boton" aria-label="Abrir menú">☰</label>
-
-      <nav class="nav" aria-label="Menú principal">
-        <ul class="nav-lista">
-          <li><a class="nav-enlace" href="./index.html">Inicio</a></li>
-          <li><a class="nav-enlace" href="./nosostros.html" aria-current="page">Nosotros</a></li>
-          <li><a class="nav-enlace" href="./servicos.html">Servicios</a></li>
-          <li><a class="nav-enlace" href="./contacto.html">Contacto</a></li>
-        </ul>
-      </nav>
+    <div class="contenedor encabezadoYT">
+      <a href="./index.html" class="logo">Tecno<span>Fix</span></a>
+      <p class="eslogan">Reparamos tu tecnología, recuperamos tu tiempo</p>
     </div>
   </header>
+<!--Navbar todos los enlaces para movernos en las paginas-->
+  <nav class="navbar" aria-label="Menú principal">
+    <ul class="nav-lista">
+      <li><a class="nav-enlace" href="./index.html">Inicio</a></li>
+      <li><a class="nav-enlace" href="./servicos.html">Servicios</a></li>
+      <li><a class="nav-enlace" href="./productos.html">Productos</a></li>
+      <li><a class="nav-enlace" href="./nosostros.html" aria-current="page">Nosotros</a></li>
+      <li><a class="nav-enlace" href="./contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
   <main>
     <!--Banner con el titulo de la pagina-->
     <section class="banner-pagina">
@@ -70,37 +68,22 @@
       </div>
     </section>
   </main>
+
+ <!-- Creamos el footer -->
 <footer class="pie">
-    <div class="pie-pagina">
+    <div class="contenedor pie-pagina">
       <section>
-        <h3>NovaTech Store</h3>
-        <p>Tecnología original con garantía y envíos a toda Colombia.</p>
+        <h3>TecnoFix</h3>
+        <p>Taller de servicio técnico en Popayán: computadores, portátiles y celulares.</p>
       </section>
-      <nav aria-label="Enlaces del pie">
-        <h3>Tienda</h3>
-        <ul>
-          <li><a href="productos.html">Catálogo</a></li>
-          <li><a href="ofertas.html">Ofertas</a></li>
-          <li><a href="carrito.html">Mi carrito</a></li>
-        </ul>
-     </nav>
-  <nav aria-label="Enlaces de la empresa">
-        <h3>Empresa</h3>
-        <ul>
-          <li><a href="nosotros.html">Nosotros</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
-          <li><a href="registro.html">Crear cuenta</a></li>
-        </ul>
-     </nav>
-   <address>
+      <address>
         <h3>Contáctanos</h3>
-      📍 Calle 7 # 10-20, Popayán<br>
-      📞 <a href="tel:+576021234567">(321)8035218</a><br>
-      ✉️ <a href="mailto:ventas@novatech.co">ventas@novatech.co</a>
+        📍 Calle 5 # 10-20, Popayán<br>
+        📞 <a href="tel:+573218035218">321 803 5218</a><br>
+        ✉️ <a href="mailto:contacto@tecnofix.co">contacto@tecnofix.co</a>
       </address>
     </div>
-    <p class="pie-copy">&copy; 2026 TecnoFix· Proyecto académico SENA · HTML5 y CSS3 puro</p>
+    <p class="pie-copy">&copy; 2026 TecnoFix. Todos los derechos reservados.</p>
   </footer>
-
 </body>
 </html>
