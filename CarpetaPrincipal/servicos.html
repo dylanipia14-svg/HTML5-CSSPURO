@@ -3,9 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>TecnoFix</title>
+    <link rel="stylesheet" href="../Styles.css">
 </head>
 <body>
-    <h1>Hola</h1>
+<!--Lo mismo cuadramos el logo y el eslogan-->
+  <header class="encabezado">
+    <div class="contenedor encabezadoYT">
+     <a href="index.html" class="logo">Tecno<span>Fix</span></a>
+    <p class="eslogan">Reparamos tu tecnología, recuperamos tu tiempo</p>
+    </div>
+  </header>
+  <!--Navbar todos los enlaces para movernos en las paginas-->
+  <nav class="navbar" aria-label="Menú principal">
+    <ul class="nav-lista">
+      <li><a class="nav-enlace" href="./index.html">Inicio</a></li>
+      <li><a class="nav-enlace" href="./servicos.html" aria-current="page">Servicios</a></li>
+      <li><a class="nav-enlace" href="./productos.html">Productos</a></li>
+      <li><a class="nav-enlace" href="./nosostros.html">Nosotros</a></li>
+      <li><a class="nav-enlace" href="./contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  <main>
+    <!--Banner con el titulo de la pagina-->
+    <section class="banner-pagina">
+      <div class="contenedor">
+        <h1>Nuestros servicios</h1>
+        <p>Precios de referencia. El diagnóstico es gratis.</p>
+      </div>
+    </section>
+
+    <!--Creamos las tablas con sus servicios que ofrecemos-->
+    <section class="seccion">
+      <div class="contenedor">
+        <div class="tabla-scroll">
+          <table class="tabla">
+        <caption>Lista de servicios y precios</caption>
+            <!--titulos -->
+        <thead>
+            <tr>
+            <th scope="col">Servicio</th>
+             <th scope="col">Tipo de equipo</th>
+            <th scope="col">Tiempo estimado</th>
+            <th scope="col">Precio</th>
+            </tr>
+        </thead>
+        <!--Los servicios-->
+         <tbody>
+         <tr>
+             <td>Mantenimiento preventivo</td>
+            <td>Computador de escritorio</td>
+            <td>1 día</td>
+            <td>$60.000</td>
+            </tr>
+             <tr>
+         <td>Cambio de pasta térmica</td>
+            <td>Portátil</td>
+            <td>1 día</td>
+             <td>$80.000</td>
+        </tr>
+             <tr>
+            <td>Formateo e instalación de Windows</td>
+            <td>Computador o portátil</td>
+            <td>4 horas</td>
+            <td>$70.000</td>
+             </tr>
+        <tr>
+            <td>Cambio de pantalla</td>
+            <td>Celular</td>
+        <td>2 horas</td>
+            <td>Desde $150.000</td>
+             </tr>
+            <tr>
+            <td>Cambio de batería</td>
+            <td>Celular</td>
+            <td>1 hora</td>
+            <td>$90.000</td>
+        </tr>
+             <tr>
+            <td>Recuperación de información</td>
+            <td>Computador, portátil o celular</td>
+            <td>2 a 3 días</td>
+            <td>Desde $120.000</td>
+         </tr>
+        </tbody>
+     </table>
+    </div>
+
+        <!--creamos un aside con una pequeña nota de precios-->
+        <aside class="tarjeta nota">
+          <h3>Importante</h3>
+          <p>Los precios pueden variar según el modelo del equipo. Todas las reparaciones tienen 3 meses de garantía.</p>
+        </aside>
+
+        <div class="grupo-botones centrado">
+          <a href="./contacto.html" class="btn btn--acento">Solicitar un servicio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Creamos el footer YT -->
+  <footer class="pie">
+    <div class="contenedor pie-pagina">
+      <section>
+        <h3>TecnoFix</h3>
+        <p>Taller de servicio técnico en Popayán: computadores, portátiles y celulares.</p>
+      </section>
+      <address>
+        <h3>Contáctanos</h3>
+        📍 Calle 5 # 10-20, Popayán<br>
+        📞 <a href="tel:+573218035218">321 803 5218</a><br>
+        ✉️ <a href="mailto:contacto@tecnofix.co">contacto@tecnofix.co</a>
+      </address>
+    </div>
+    <p class="pie-copy">&copy; 2026 TecnoFix. Todos los derechos reservados.</p>
+  </footer>
 </body>
 </html>
