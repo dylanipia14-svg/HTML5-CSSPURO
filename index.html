@@ -2,10 +2,153 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=./CarpetaPrincipal/index.html">
-  <title>TecnoFix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TecnoFix: reparación de computadores, portátiles y celulares en Popayán.">
+  <title>TecnoFix | Inicio</title>
+
+  <link rel="stylesheet" href="../Styles.css">
 </head>
 <body>
-  <a href="./CarpetaPrincipal/index.html">Ir a la página</a>
+  <!--Cuadramos el logo y el eslogan--> 
+  <header class="encabezado">
+    <div class="contenedor encabezadoYT">
+      <a href="index.html" class="logo">Tecno<span>Fix</span></a>
+      <p class="eslogan">Reparamos tu tecnología, recuperamos tu tiempo</p>
+    </div>
+  </header>
+  <!--Navbar todos los enlaces para movernos en las paginas-->
+    <nav class="navbar" aria-label="Menú principal">
+    <ul class="nav-lista">
+      <li><a class="nav-enlace" href="./index.html" aria-current="page">Inicio</a></li>
+      <li><a class="nav-enlace" href="./servicos.html">Servicios</a></li>
+      <li><a class="nav-enlace" href="./productos.html">Productos</a></li>
+      <li><a class="nav-enlace" href="./nosostros.html">Nosotros</a></li>
+      <li><a class="nav-enlace" href="./contacto.html">Contacto</a></li>
+
+    </ul>
+  </nav>
+  <main>
+    <!--Creamos la primera sección  -->
+    <section class="hero">
+      <div class="contenedor hero-contenido">
+        <div>
+        <h1>Bienvenido a TecnoFix</h1>
+        <p>Reparamos computadores, portátiles y celulares en Popayán. Diagnóstico gratis y garantía en cada servicio.</p>
+          <div class="grupo-botones">
+            <a href="contacto.html" class="btn btn--acento">Agendar revisión</a>
+            <a href="servicos.html" class="btn btn--claro">Ver todos los servicios</a>
+          </div>
+        </div>
+        <figure class="hero-icono">
+         <img src="../Assets/Imagenes/5.png" alt="Pantalla con código de programación">
+        </figure>
+      </div>
+    </section>
+    <!--Creamos una segunda seccion -->
+    <section class="seccion" id="servicios-destacados">
+      <div class="contenedor">
+        <h2 class="seccion-titulo">Servicios destacados</h2>
+        <p class="seccion-subtitulo">Lo que más nos piden nuestros clientes.</p>
+        <div class="YT">
+          <article class="producto">
+            <figure class="producto-imagen">
+              <img src="../Assets/Imagenes/Cuatro.jpg" alt="Técnico revisando un computador">
+            </figure>
+            <div class="producto-cuerpo">
+              <h3>Mantenimiento de computadores</h3>
+              <p>Limpieza interna, cambio de pasta térmica y optimización del sistema.</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen">
+              <img src="../Assets/Productos/assets/six.png" alt="Técnico trabajando en un equipo">
+            </figure>
+            <div class="producto-cuerpo">
+              <h3>Reparación de celulares</h3>
+              <p>Cambio de pantalla, batería y puerto de carga.</p>
+            </div>
+          </article>
+          <article class="producto">
+            <figure class="producto-imagen">
+              <img src="../Assets/Imagenes/Tres.jpg" alt="Persona instalando programas en un portátil">
+            </figure>
+            <div class="producto-cuerpo">
+              <h3>Formateo e instalación</h3>
+              <p>Instalamos el sistema operativo, los programas y hacemos copias de seguridad.</p>
+            </div>
+          </article>
+        </div>
+        <div class="grupo-botones centrado">
+          <a href="servicos.html" class="btn btn--primario">Ver todos los servicios</a>
+        </div>
+      </div>
+    </section>
+
+    <!--Creamos esta seccion para el contenido del video-->
+    <section class="seccion seccion--blanca" id="video">
+      <div class="contenedor video">
+        <figure>
+          <video controls preload="metadata">
+            <source src="../Assets/Grabación de pantalla 2026-07-31 212756.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+          </video>
+          <figcaption>Video promocional de TecnoFix.</figcaption>
+        </figure>
+        <!--Creamos un aside para agregarle información complementaria sobre el video-->
+        <aside>
+          <h2>¿Por qué elegirnos?</h2>
+          <ul class="lista-check">
+            <li>Diagnóstico gratis</li>
+            <li>Garantía de 3 meses en reparaciones</li>
+            <li>Repuestos originales</li>
+            <li>Atención por WhatsApp y en el taller</li>
+          </ul>
+          <a href="nosostros.html" class="btn btn--borde">Conócenos</a>
+        </aside>
+      </div>
+    </section>
+
+    <!--los beneficios de trabajar con n-->
+    <section class="seccion beneficios">
+      <div class="contenedor">
+        <h2 class="seccion-titulo">Trabajamos con confianza</h2>
+        <div class="YT">
+          <article class="beneficio">
+            <figure class="beneficio-icono"><img src="../Assets/Footer/Dos.png" alt=""></figure>
+            <h3>Garantía</h3>
+            <p>3 meses en todas las reparaciones.</p>
+          </article>
+          <article class="beneficio">
+            <figure class="beneficio-icono"><img src="../Assets/Footer/Tres.png" alt=""></figure>
+            <h3>Pago seguro</h3>
+            <p>Efectivo, transferencia o Nequi.</p>
+          </article>
+          <article class="beneficio">
+            <figure class="beneficio-icono"><img src="../Assets/Footer/Cuatro.png" alt=""></figure>
+            <h3>Soporte</h3>
+            <p>Atención de lunes a sábado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+    <!-- Creamos el footer  -->
+  <footer class="pie">
+    <div class="contenedor pie-pagina">
+      <section>
+        <h3>TecnoFix</h3>
+        <p>Taller de servicio técnico en Popayán: computadores, portátiles y celulares.</p>
+      </section>
+      <address>
+        <h3>Contáctanos</h3>
+        📍 Calle 5 # 10-20, Popayán<br>
+        📞 <a href="tel:+573218035218">321 803 5218</a><br>
+        ✉️ <a href="mailto:contacto@tecnofix.co">contacto@tecnofix.co</a>
+      </address>
+    </div>
+    <p class="pie-copy">&copy; 2026 TecnoFix. Todos los derechos reservados   YT.</p>
+  </footer>
+
 </body>
 </html>
