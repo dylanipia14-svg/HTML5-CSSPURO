@@ -1,0 +1,486 @@
+/* ==========================================================
+   TecnoFix - Hoja de estilos
+   Solo CSS3. Todos los colores en hexadecimal (#RRGGBB).
+   Indice:
+     1. Variables de color
+     2. Reinicio y estilos generales
+     3. Header (logo y eslogan)
+     4. Navbar estatico
+     5. Botones
+     6. Banners
+     7. Tarjetas (grid)
+     8. Video y lista
+     9. Beneficios
+    10. Tabla de servicios
+    11. Formulario
+    12. Contacto
+    13. Nosotros
+    14. Footer
+    15. Responsive (@media)
+   ========================================================== */
+
+
+/* ---------- 1. Variables de color ---------- */
+:root {
+  --azul-oscuro:  #0D47A1;   /* header, footer y titulos */
+  --navbar:       #0B1F3A;   /* fondo del navbar */
+  --azul:         #1E88E5;   /* botones y enlaces */
+  --azul-hover:   #1565C0;
+  --azul-claro:   #E3F2FD;   /* fondos suaves */
+  --turquesa:     #00C2A8;   /* detalles */
+  --naranja:      #FF6B35;   /* enlace activo y llamados a la accion */
+  --naranja-hover:#E85A26;
+  --fondo:        #F5F7FA;   /* fondo general */
+  --blanco:       #FFFFFF;
+  --texto:        #1F2937;   /* texto principal */
+  --gris:         #6B7280;   /* texto secundario */
+  --gris-claro:   #CBD5E1;   /* textos sobre fondo oscuro */
+  --borde:        #E5E7EB;
+  --exito:        #2E7D32;   /* campo valido */
+  --error:        #E53935;   /* campo invalido */
+
+  --radio: 10px;
+  --sombra: 0 4px 14px #D0D7E2;
+  --ancho-max: 1150px;
+}
+
+
+/* ---------- 2. Reinicio y estilos generales ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main { flex: 1; }
+
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+a { color: var(--azul); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h1, h2, h3 { line-height: 1.25; color: var(--azul-oscuro); }
+h1 { font-size: 2.2rem; }
+h2 { font-size: 1.7rem; margin-bottom: 1rem; }
+h3 { font-size: 1.15rem; margin-bottom: .4rem; }
+
+.contenedor {
+  width: 92%;
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+}
+
+.seccion { padding: 3rem 0; }
+.seccion--blanca { background-color: var(--blanco); }
+
+.seccion-titulo { text-align: center; }
+.seccion-subtitulo {
+  text-align: center;
+  color: var(--gris);
+  margin: -.5rem auto 2rem;
+  max-width: 650px;
+}
+
+
+/* ---------- 3. Header (logo y eslogan) ---------- */
+.encabezado {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+.encabezadoYT {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.logo {
+  color: var(--blanco);
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+.logo span { color: var(--naranja); }
+.logo:hover { text-decoration: none; }
+
+.eslogan {
+  color: var(--gris-claro);
+  font-style: italic;
+}
+
+
+/* ---------- 4. Navbar estatico ---------- */
+.navbar {
+  position: static;
+  background-color: var(--navbar);
+}
+
+.nav-lista {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.nav-enlace {
+  display: block;
+  color: var(--gris-claro);
+  padding: .9rem 1.2rem;
+  font-weight: 600;
+}
+
+.nav-enlace:hover {
+  background-color: var(--azul);
+  color: var(--blanco);
+  text-decoration: none;
+}
+
+/* Vista actual resaltada con otro color (RF06) */
+.nav-enlace[aria-current="page"] {
+  background-color: var(--naranja);
+  color: var(--blanco);
+}
+
+
+/* ---------- 5. Botones ---------- */
+.btn {
+  display: inline-block;
+  padding: .7rem 1.4rem;
+  border: 2px solid var(--azul);
+  border-radius: var(--radio);
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  text-align: center;
+  transition: background-color .2s, transform .2s;
+}
+.btn:hover { text-decoration: none; transform: translateY(-2px); }
+
+.btn--primario { background-color: var(--azul); color: var(--blanco); }
+.btn--primario:hover { background-color: var(--azul-hover); border-color: var(--azul-hover); }
+
+.btn--acento { background-color: var(--naranja); border-color: var(--naranja); color: var(--blanco); }
+.btn--acento:hover { background-color: var(--naranja-hover); border-color: var(--naranja-hover); }
+
+.btn--borde { background-color: var(--fondo); border-color: var(--azul); color: var(--azul); }
+.btn--borde:hover { background-color: var(--azul-claro); }
+
+.btn--claro { background-color: var(--azul); border-color: var(--blanco); color: var(--blanco); }
+.btn--claro:hover { background-color: var(--azul-hover); }
+
+.grupo-botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem;
+  margin-top: 1.5rem;
+}
+
+.centrado { justify-content: center; }
+
+
+/* ---------- 6. Banners ---------- */
+/* Banner de bienvenida (inicio) */
+.hero {
+  background: linear-gradient(135deg, #0D47A1 0%, #1E88E5 100%);
+  color: var(--blanco);
+  padding: 4.5rem 0;
+}
+
+.hero-contenido {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero h1 { color: var(--blanco); font-size: 2.6rem; }
+.hero p { color: var(--azul-claro); font-size: 1.1rem; margin-top: 1rem; }
+.hero-icono img { border-radius: var(--radio); }
+
+/* Banner pequeno con el titulo de cada pagina */
+.banner-pagina {
+  background-color: var(--azul);
+  color: var(--blanco);
+  padding: 2.5rem 0;
+  text-align: center;
+}
+.banner-pagina h1 { color: var(--blanco); }
+.banner-pagina p { color: var(--azul-claro); }
+
+
+/* ---------- 7. Tarjetas (grid) ---------- */
+/* Grilla automatica: tantas columnas como quepan de minimo 230px */
+.YT {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Tarjeta de servicio o producto */
+.producto {
+  background-color: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.producto-imagen { background-color: var(--blanco); }
+
+/* Todas las imagenes de las tarjetas del mismo alto, sin deformarse */
+.producto-imagen img,
+.tarjeta img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.producto-cuerpo {
+  padding: 1rem 1.2rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  flex: 1;
+}
+
+.producto-precio { font-size: 1.3rem; font-weight: 700; color: var(--azul-oscuro); }
+.producto-precio del { font-size: .95rem; color: var(--gris); font-weight: 400; margin-right: .4rem; }
+.producto .btn { margin-top: auto; }
+
+/* Letrero "Nuevo" o "-20%" en la esquina */
+.etiqueta {
+  position: absolute;
+  top: .8rem;
+  left: .8rem;
+  background-color: var(--naranja);
+  color: var(--blanco);
+  font-size: .8rem;
+  font-weight: 700;
+  padding: .2rem .6rem;
+  border-radius: 20px;
+}
+.etiqueta--nuevo { background-color: var(--turquesa); }
+
+
+/* ---------- 8. Video y lista ---------- */
+.video {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.video video {
+  width: 100%;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  background-color: #000000;
+}
+
+.video figcaption { font-size: .9rem; color: var(--gris); margin-top: .5rem; }
+
+.lista-check { list-style: none; margin: 1rem 0 1.5rem; }
+.lista-check li { padding-left: 1.8rem; position: relative; margin-bottom: .5rem; }
+.lista-check li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: var(--turquesa);
+  font-weight: 700;
+}
+
+
+/* ---------- 9. Beneficios (inicio) ---------- */
+.beneficios { background-color: var(--azul-oscuro); color: var(--blanco); }
+.beneficios h2,
+.beneficios h3 { color: var(--blanco); }
+.beneficio { text-align: center; padding: 1rem; }
+.beneficio p { color: var(--gris-claro); }
+
+.beneficio-icono img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: var(--radio);
+  margin-bottom: .8rem;
+}
+
+
+/* ---------- 10. Tabla de servicios ---------- */
+.tabla-scroll { overflow-x: auto; }
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--blanco);
+  border-radius: var(--radio);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+}
+
+.tabla caption { text-align: left; font-weight: 700; padding: .6rem 0; color: var(--azul-oscuro); }
+.tabla th,
+.tabla td { padding: .85rem 1rem; text-align: left; border-bottom: 1px solid var(--borde); }
+.tabla thead th { background-color: var(--azul-oscuro); color: var(--blanco); }
+.tabla tbody tr:nth-child(even) { background-color: var(--azul-claro); }
+
+/* Nota (aside) debajo de la tabla */
+.nota {
+  margin-top: 1.5rem;
+  border-left: 5px solid var(--naranja);
+}
+
+
+/* ---------- 11. Formulario ---------- */
+.formulario {
+  background-color: var(--blanco);
+  padding: 2rem;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+
+.campo { margin-bottom: 1rem; display: flex; flex-direction: column; }
+.campo label { font-weight: 600; margin-bottom: .3rem; font-size: .95rem; }
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: .7rem .9rem;
+  border: 1px solid var(--gris-claro);
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  background-color: var(--blanco);
+  color: var(--texto);
+}
+
+textarea { resize: vertical; min-height: 130px; }
+
+/* Campo seleccionado */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--azul-claro);
+  border-color: var(--azul);
+}
+
+/* Validacion visual sin JavaScript: rojo si esta mal, verde si esta bien */
+input:not(:placeholder-shown):invalid { border-color: var(--error); }
+input:not(:placeholder-shown):valid   { border-color: var(--exito); }
+
+
+/* ---------- 12. Contacto ---------- */
+.contacto {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.contacto-info {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  border-radius: var(--radio);
+  padding: 2rem;
+}
+
+.contacto-info h2,
+.contacto-info h3 { color: var(--blanco); }
+.contacto-info h3 { margin-top: 1.2rem; }
+.contacto-info address { font-style: normal; line-height: 2; }
+.contacto-info a { color: var(--turquesa); }
+
+
+/* ---------- 13. Nosotros ---------- */
+.tarjeta {
+  background-color: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 1.6rem;
+}
+
+.tarjeta--borde { border-left: 5px solid var(--naranja); }
+.tarjeta figure { margin-bottom: 1rem; }
+.tarjeta img { border-radius: var(--radio); }
+
+
+/* ---------- 14. Footer ---------- */
+.pie {
+  background-color: var(--azul-oscuro);
+  color: var(--gris-claro);
+  padding: 2.5rem 0 1rem;
+  margin-top: 3rem;
+}
+
+.pie-pagina {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.pie h3 { color: var(--blanco); }
+.pie address { font-style: normal; }
+.pie a { color: var(--gris-claro); }
+.pie a:hover { color: var(--naranja); }
+
+.pie-copy {
+  text-align: center;
+  border-top: 1px solid var(--azul);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  font-size: .85rem;
+}
+
+
+/* ---------- 15. Responsive (@media) ---------- */
+/* Solo se aplica en pantallas de 768px o menos (celulares y tabletas) */
+@media (max-width: 768px) {
+
+  /* Las grillas de 2 columnas pasan a 1 */
+  .hero-contenido,
+  .video,
+  .contacto {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 { font-size: 1.9rem; }
+
+  /* Logo y eslogan uno debajo del otro */
+  .encabezadoYT {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Enlaces del navbar en columna */
+  .nav-lista {
+    flex-direction: column;
+    text-align: center;
+  }
+}
